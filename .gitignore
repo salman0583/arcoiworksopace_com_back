@@ -1,0 +1,71 @@
+# ================================================================
+# ARCO Workplace — Django Backend .gitignore
+# ================================================================
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables & Secrets
+.env
+.env.*
+.env.local
+!.env.example
+
+# Django Runtime Logs
+logs/
+*.log
+
+# Django Media & Runtime User Uploads
+media/
+uploads/
+
+# Database Files & Local Dumps/Backups
+*.sqlite3
+db.sqlite3
+backups/
+*.sql
+*.dump
+
+# Static Collection Build Output
+staticfiles/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.tox/
+.nox/
+
+# Type Checking & Linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# Local Scratch & One-off Test Scripts
+test.py
+scratch/
+scratch_*.png
+test_*.pdf
+*.pdf
+
+# Internal Developer & Maintenance Scripts (Excluded from Commercial Release)
+scripts/map_real_assets.py
+scripts/execute_vendor_cleanup.py

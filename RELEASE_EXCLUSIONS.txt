@@ -1,0 +1,60 @@
+# ================================================================
+# ARCO Workplace Commercial Edition — Packaging Exclusion Manifest
+# ================================================================
+# Every pattern and path listed below MUST be excluded from the
+# commercial customer-facing release archive (.zip).
+#
+# 1. Environment Secrets & Credentials:
+.env
+.env.*
+.env.local
+*.key
+*.pem
+
+# 2. Local Virtual Environments:
+venv/
+.venv/
+env/
+ENV/
+
+# 3. System & Runtime Logs:
+logs/
+*.log
+
+# 4. User Media & Database Artifacts:
+media/
+uploads/
+*.sqlite3
+db.sqlite3
+backups/
+*.sql
+*.dump
+
+# 5. Compiled Bytecode & Caches:
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# 6. Local Test Artifacts & Scratch PNGs/PDFs:
+scratch_*.png
+test_*.pdf
+*.pdf
+scratch/
+test.py
+
+# 7. Internal Maintenance Scripts (Containing Legacy Tags or Destructive Operations):
+scripts/map_real_assets.py
+scripts/execute_vendor_cleanup.py
+scripts/
+
+# 8. Internal Developer Docs & Audit Reports:
+README_MANUAL_TESTING.md
+README_PHASE4_ASSET_TESTING.md
+docs/COMMERCIAL_RELEASE_AUDIT.md
+
